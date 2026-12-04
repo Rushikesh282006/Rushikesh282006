@@ -106,7 +106,7 @@
    "2026-12-03": 7,
    "2026-12-04": 2
   },
-  "synced": "2026-12-04 14:08 UTC"
+  "synced": "2026-12-04 22:15 UTC"
  },
  "leetcode": {
   "totals": {
@@ -116,13 +116,18 @@
    "Hard": 996
   },
   "solved": {
-   "All": 174,
-   "Easy": 99,
+   "All": 175,
+   "Easy": 100,
    "Medium": 73,
    "Hard": 2
   },
   "rank": 1033709,
   "recent": [
+   {
+    "title": "First Matching Character From Both Ends",
+    "slug": "first-matching-character-from-both-ends",
+    "ts": 1796404880
+   },
    {
     "title": "Top K Frequent Elements",
     "slug": "top-k-frequent-elements",
@@ -142,15 +147,10 @@
     "title": "First Bad Version",
     "slug": "first-bad-version",
     "ts": 1795186968
-   },
-   {
-    "title": "Search Insert Position",
-    "slug": "search-insert-position",
-    "ts": 1795183819
    }
   ],
   "streak": 24,
   "active_days": 113,
-  "synced": "2026-12-04 14:08 UTC"
+  "synced": "2026-12-04 22:15 UTC"
  }
 }
