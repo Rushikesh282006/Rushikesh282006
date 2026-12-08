@@ -13,7 +13,7 @@
 <rect width="1000" height="436" rx="18" fill="url(#bg)"/><rect x=".5" y=".5" width="999" height="435" rx="18" fill="none" stroke="#38bdf8" stroke-opacity=".25"/>
 <rect x="40" y="19" width="64" height="22" rx="11" fill="#4ade80" fill-opacity=".12" stroke="#4ade80" stroke-opacity=".55"/><circle cx="56" cy="30" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/><animate attributeName="r" values="3.5;5;3.5" dur="1.6s" repeatCount="indefinite"/></circle><text x="68" y="34" font-family="'Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="700" fill="#4ade80" letter-spacing="1.5">LIVE</text>
 <text x="116" y="36" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">GitHub activity · @Rushikesh282006</text>
-<text x="960" y="35" text-anchor="end" font-family="'Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#64748b">synced 2026-12-07 17:52 UTC</text>
+<text x="960" y="35" text-anchor="end" font-family="'Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#64748b">synced 2026-12-08 05:53 UTC</text>
 <text x="76" y="77" font-family="'Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="10" fill="#64748b">Dec</text>
 <text x="140" y="77" font-family="'Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="10" fill="#64748b">Jan</text>
 <text x="204" y="77" font-family="'Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="10" fill="#64748b">Feb</text>
@@ -394,7 +394,8 @@
 <rect class="c" x="892" y="166" width="13" height="13" rx="3" fill="#155e75" style="animation-delay:1.12s"/>
 <rect class="c" x="892" y="182" width="13" height="13" rx="3" fill="#151c36" style="animation-delay:1.12s"/>
 <rect class="c" x="908" y="86" width="13" height="13" rx="3" fill="#155e75" style="animation-delay:1.14s"/>
-<rect class="c today" x="908" y="102" width="13" height="13" rx="3" fill="#155e75" stroke="#f8fafc" stroke-width="1.4" style="animation-delay:1.14s"/>
+<rect class="c" x="908" y="102" width="13" height="13" rx="3" fill="#155e75" style="animation-delay:1.14s"/>
+<rect class="c today" x="908" y="118" width="13" height="13" rx="3" fill="#151c36" stroke="#f8fafc" stroke-width="1.4" style="animation-delay:1.14s"/>
 <g clip-path="url(#hm)"><rect y="86" width="140" height="109" fill="url(#sweep)"><animateTransform attributeName="transform" type="translate" from="-140 0" to="1000 0" dur="6s" repeatCount="indefinite"/></rect></g>
 <text x="770" y="216" text-anchor="end" font-family="'Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="10" fill="#64748b">Less</text>
 <rect x="778" y="206" width="13" height="13" rx="3" fill="#151c36"/>
@@ -411,12 +412,12 @@
 <g class="t" style="animation-delay:0.8s"><rect x="810" y="240" width="140" height="88" rx="12" fill="#0f1630" stroke="#38bdf8" stroke-opacity=".2"/><text x="824" y="264" font-family="'Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" fill="#94a3b8" letter-spacing="1.2">FOLLOWERS</text><text x="824" y="298" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="29" font-weight="800" fill="url(#tg)">2</text><text x="824" y="317" font-family="'Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="10" fill="#64748b">on GitHub</text></g>
 <text x="50" y="362" font-family="'Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="10" fill="#94a3b8" letter-spacing="1.5">TOP LANGUAGES · BY CODE SIZE</text>
 <g clip-path="url(#lb)">
-<rect x="50.0" y="376" width="286.9" height="14" fill="#DA5B0B"/>
-<rect x="336.9" y="376" width="189.9" height="14" fill="#3572A5"/>
-<rect x="526.9" y="376" width="119.5" height="14" fill="#3178c6"/>
-<rect x="646.4" y="376" width="114.2" height="14" fill="#f1e05a"/>
-<rect x="760.6" y="376" width="97.2" height="14" fill="#e34c26"/>
-<rect x="857.8" y="376" width="92.2" height="14" fill="#663399"/>
+<rect x="50.0" y="376" width="286.5" height="14" fill="#DA5B0B"/>
+<rect x="336.5" y="376" width="191.1" height="14" fill="#3572A5"/>
+<rect x="527.6" y="376" width="119.3" height="14" fill="#3178c6"/>
+<rect x="646.9" y="376" width="114.0" height="14" fill="#f1e05a"/>
+<rect x="760.9" y="376" width="97.1" height="14" fill="#e34c26"/>
+<rect x="858.0" y="376" width="92.0" height="14" fill="#663399"/>
 <rect x="50" y="376" width="900" height="14" fill="none"/></g>
 <clipPath id="lb2"><rect x="50" y="376" width="900" height="14" rx="7"/></clipPath>
 <rect x="50" y="374" width="900" height="18" fill="#0a0f1f"><animate attributeName="x" from="50" to="950" dur="1.4s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/><animate attributeName="width" from="900" to="0" dur="1.4s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect>
