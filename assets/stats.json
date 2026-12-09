@@ -8,12 +8,12 @@
    [
     "Jupyter Notebook",
     "#DA5B0B",
-    502709
+    504479
    ],
    [
     "Python",
     "#3572A5",
-    335401
+    398965
    ],
    [
     "TypeScript",
@@ -106,9 +106,10 @@
    "2026-12-03": 7,
    "2026-12-04": 2,
    "2026-12-06": 1,
-   "2026-12-07": 1
+   "2026-12-07": 1,
+   "2026-12-08": 2
   },
-  "synced": "2026-12-08 17:26 UTC"
+  "synced": "2026-12-09 03:01 UTC"
  },
  "leetcode": {
   "totals": {
@@ -118,13 +119,18 @@
    "Hard": 999
   },
   "solved": {
-   "All": 177,
+   "All": 178,
    "Easy": 101,
-   "Medium": 74,
+   "Medium": 75,
    "Hard": 2
   },
   "rank": 1023400,
   "recent": [
+   {
+    "title": "Minimum Average Difference",
+    "slug": "minimum-average-difference",
+    "ts": 1796753925
+   },
    {
     "title": "Find First and Last Position of Element in Sorted Array",
     "slug": "find-first-and-last-position-of-element-in-sorted-array",
@@ -144,15 +150,10 @@
     "title": "Minimum Number of Food Buckets to Feed the Hamsters",
     "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
     "ts": 1796654374
-   },
-   {
-    "title": "Best Time to Buy and Sell Stock",
-    "slug": "best-time-to-buy-and-sell-stock",
-    "ts": 1796574192
    }
   ],
   "streak": 24,
   "active_days": 116,
-  "synced": "2026-12-08 17:26 UTC"
+  "synced": "2026-12-09 03:01 UTC"
  }
 }
