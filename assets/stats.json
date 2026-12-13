@@ -109,7 +109,7 @@
    "2026-12-07": 1,
    "2026-12-08": 2
   },
-  "synced": "2026-12-13 05:45 UTC"
+  "synced": "2026-12-13 20:36 UTC"
  },
  "leetcode": {
   "totals": {
@@ -119,13 +119,23 @@
    "Hard": 1000
   },
   "solved": {
-   "All": 181,
-   "Easy": 102,
-   "Medium": 77,
+   "All": 183,
+   "Easy": 103,
+   "Medium": 78,
    "Hard": 2
   },
-  "rank": 995698,
+  "rank": 996163,
   "recent": [
+   {
+    "title": "Minimum Size Subarray Sum",
+    "slug": "minimum-size-subarray-sum",
+    "ts": 1797173538
+   },
+   {
+    "title": "Replace All Digits with Characters",
+    "slug": "replace-all-digits-with-characters",
+    "ts": 1797171453
+   },
    {
     "title": "Longest Substring Without Repeating Characters",
     "slug": "longest-substring-without-repeating-characters",
@@ -140,20 +150,10 @@
     "title": "Remove Duplicates from Sorted Array",
     "slug": "remove-duplicates-from-sorted-array",
     "ts": 1797085423
-   },
-   {
-    "title": "Search in Rotated Sorted Array",
-    "slug": "search-in-rotated-sorted-array",
-    "ts": 1796926000
-   },
-   {
-    "title": "Replace Elements in an Array",
-    "slug": "replace-elements-in-an-array",
-    "ts": 1796918219
    }
   ],
   "streak": 24,
-  "active_days": 119,
-  "synced": "2026-12-13 05:45 UTC"
+  "active_days": 120,
+  "synced": "2026-12-13 20:36 UTC"
  }
 }
