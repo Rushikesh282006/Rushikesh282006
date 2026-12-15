@@ -109,7 +109,7 @@
    "2026-12-07": 1,
    "2026-12-08": 2
   },
-  "synced": "2026-12-14 09:15 UTC"
+  "synced": "2026-12-15 09:08 UTC"
  },
  "leetcode": {
   "totals": {
@@ -124,8 +124,13 @@
    "Medium": 78,
    "Hard": 2
   },
-  "rank": 996163,
+  "rank": 985103,
   "recent": [
+   {
+    "title": "Product of Array Except Self",
+    "slug": "product-of-array-except-self",
+    "ts": 1797253048
+   },
    {
     "title": "Minimum Size Subarray Sum",
     "slug": "minimum-size-subarray-sum",
@@ -145,15 +150,10 @@
     "title": "Container With Most Water",
     "slug": "container-with-most-water",
     "ts": 1797086352
-   },
-   {
-    "title": "Remove Duplicates from Sorted Array",
-    "slug": "remove-duplicates-from-sorted-array",
-    "ts": 1797085423
    }
   ],
   "streak": 24,
-  "active_days": 120,
-  "synced": "2026-12-14 09:15 UTC"
+  "active_days": 121,
+  "synced": "2026-12-15 09:08 UTC"
  }
 }
