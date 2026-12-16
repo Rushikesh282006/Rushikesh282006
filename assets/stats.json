@@ -109,14 +109,14 @@
    "2026-12-07": 1,
    "2026-12-08": 2
   },
-  "synced": "2026-12-15 09:08 UTC"
+  "synced": "2026-12-16 05:23 UTC"
  },
  "leetcode": {
   "totals": {
-   "All": 4142,
+   "All": 4143,
    "Easy": 980,
    "Medium": 2162,
-   "Hard": 1000
+   "Hard": 1001
   },
   "solved": {
    "All": 183,
@@ -124,8 +124,18 @@
    "Medium": 78,
    "Hard": 2
   },
-  "rank": 985103,
+  "rank": 985630,
   "recent": [
+   {
+    "title": "Reverse Linked List",
+    "slug": "reverse-linked-list",
+    "ts": 1797344325
+   },
+   {
+    "title": "Remove Nth Node From End of List",
+    "slug": "remove-nth-node-from-end-of-list",
+    "ts": 1797341040
+   },
    {
     "title": "Product of Array Except Self",
     "slug": "product-of-array-except-self",
@@ -140,20 +150,10 @@
     "title": "Replace All Digits with Characters",
     "slug": "replace-all-digits-with-characters",
     "ts": 1797171453
-   },
-   {
-    "title": "Longest Substring Without Repeating Characters",
-    "slug": "longest-substring-without-repeating-characters",
-    "ts": 1797087894
-   },
-   {
-    "title": "Container With Most Water",
-    "slug": "container-with-most-water",
-    "ts": 1797086352
    }
   ],
   "streak": 24,
-  "active_days": 121,
-  "synced": "2026-12-15 09:08 UTC"
+  "active_days": 122,
+  "synced": "2026-12-16 05:23 UTC"
  }
 }
