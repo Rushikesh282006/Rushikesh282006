@@ -109,7 +109,7 @@
    "2026-12-07": 1,
    "2026-12-08": 2
   },
-  "synced": "2026-12-18 08:58 UTC"
+  "synced": "2026-12-18 15:37 UTC"
  },
  "leetcode": {
   "totals": {
@@ -119,13 +119,23 @@
    "Hard": 1001
   },
   "solved": {
-   "All": 183,
-   "Easy": 103,
+   "All": 184,
+   "Easy": 104,
    "Medium": 78,
    "Hard": 2
   },
-  "rank": 986556,
+  "rank": 986947,
   "recent": [
+   {
+    "title": "Merge Two Sorted Lists",
+    "slug": "merge-two-sorted-lists",
+    "ts": 1797604919
+   },
+   {
+    "title": "Linked List Cycle",
+    "slug": "linked-list-cycle",
+    "ts": 1797603062
+   },
    {
     "title": "Find Peak Element",
     "slug": "find-peak-element",
@@ -140,20 +150,10 @@
     "title": "Reverse Linked List",
     "slug": "reverse-linked-list",
     "ts": 1797344325
-   },
-   {
-    "title": "Remove Nth Node From End of List",
-    "slug": "remove-nth-node-from-end-of-list",
-    "ts": 1797341040
-   },
-   {
-    "title": "Product of Array Except Self",
-    "slug": "product-of-array-except-self",
-    "ts": 1797253048
    }
   ],
   "streak": 24,
-  "active_days": 123,
-  "synced": "2026-12-18 08:58 UTC"
+  "active_days": 124,
+  "synced": "2026-12-18 15:37 UTC"
  }
 }
