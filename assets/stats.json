@@ -107,53 +107,54 @@
    "2026-12-04": 2,
    "2026-12-06": 1,
    "2026-12-07": 1,
-   "2026-12-08": 2
+   "2026-12-08": 2,
+   "2026-12-19": 1
   },
-  "synced": "2026-12-19 11:13 UTC"
+  "synced": "2026-12-19 16:15 UTC"
  },
  "leetcode": {
   "totals": {
-   "All": 4143,
-   "Easy": 980,
-   "Medium": 2162,
-   "Hard": 1001
+   "All": 4147,
+   "Easy": 981,
+   "Medium": 2164,
+   "Hard": 1002
   },
   "solved": {
-   "All": 185,
-   "Easy": 104,
-   "Medium": 79,
-   "Hard": 2
+   "All": 190,
+   "Easy": 106,
+   "Medium": 81,
+   "Hard": 3
   },
   "rank": 975881,
   "recent": [
    {
-    "title": "Reorder List",
-    "slug": "reorder-list",
-    "ts": 1797609359
+    "title": "Sum of Subarray Extremum Ratios II",
+    "slug": "sum-of-subarray-extremum-ratios-ii",
+    "ts": 1797695205
    },
    {
-    "title": "Merge Two Sorted Lists",
-    "slug": "merge-two-sorted-lists",
-    "ts": 1797604919
+    "title": "Maximum Score With Switching and Decay Penalties I",
+    "slug": "maximum-score-with-switching-and-decay-penalties-i",
+    "ts": 1797695007
    },
    {
-    "title": "Linked List Cycle",
-    "slug": "linked-list-cycle",
-    "ts": 1797603062
+    "title": "Count Subarrays With Exactly Two Equal Endpoints",
+    "slug": "count-subarrays-with-exactly-two-equal-endpoints",
+    "ts": 1797692857
    },
    {
-    "title": "Find Peak Element",
-    "slug": "find-peak-element",
-    "ts": 1797520786
+    "title": "Sum of Subarray Extremum Ratios I",
+    "slug": "sum-of-subarray-extremum-ratios-i",
+    "ts": 1797691947
    },
    {
-    "title": "Find Minimum in Rotated Sorted Array",
-    "slug": "find-minimum-in-rotated-sorted-array",
-    "ts": 1797519111
+    "title": "Check If String Is a Prefix of Array",
+    "slug": "check-if-string-is-a-prefix-of-array",
+    "ts": 1797689537
    }
   ],
   "streak": 24,
-  "active_days": 124,
-  "synced": "2026-12-19 11:13 UTC"
+  "active_days": 125,
+  "synced": "2026-12-19 16:15 UTC"
  }
 }
