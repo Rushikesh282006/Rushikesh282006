@@ -8,7 +8,7 @@
    [
     "Python",
     "#3572A5",
-    513232
+    576886
    ],
    [
     "Jupyter Notebook",
@@ -108,9 +108,10 @@
    "2026-12-06": 1,
    "2026-12-07": 1,
    "2026-12-08": 2,
-   "2026-12-19": 1
+   "2026-12-19": 1,
+   "2026-12-20": 2
   },
-  "synced": "2026-12-20 08:51 UTC"
+  "synced": "2026-12-20 14:57 UTC"
  },
  "leetcode": {
   "totals": {
@@ -120,13 +121,23 @@
    "Hard": 1003
   },
   "solved": {
-   "All": 191,
+   "All": 192,
    "Easy": 107,
-   "Medium": 81,
+   "Medium": 82,
    "Hard": 3
   },
-  "rank": 975881,
+  "rank": 943609,
   "recent": [
+   {
+    "title": "Two Sum II - Input Array Is Sorted",
+    "slug": "two-sum-ii-input-array-is-sorted",
+    "ts": 1797777779
+   },
+   {
+    "title": "Sum of Subarray Ranges",
+    "slug": "sum-of-subarray-ranges",
+    "ts": 1797777351
+   },
    {
     "title": "Missing Number",
     "slug": "missing-number",
@@ -141,20 +152,10 @@
     "title": "Maximum Score With Switching and Decay Penalties I",
     "slug": "maximum-score-with-switching-and-decay-penalties-i",
     "ts": 1797695007
-   },
-   {
-    "title": "Count Subarrays With Exactly Two Equal Endpoints",
-    "slug": "count-subarrays-with-exactly-two-equal-endpoints",
-    "ts": 1797692857
-   },
-   {
-    "title": "Sum of Subarray Extremum Ratios I",
-    "slug": "sum-of-subarray-extremum-ratios-i",
-    "ts": 1797691947
    }
   ],
   "streak": 24,
-  "active_days": 125,
-  "synced": "2026-12-20 08:51 UTC"
+  "active_days": 126,
+  "synced": "2026-12-20 14:57 UTC"
  }
 }
