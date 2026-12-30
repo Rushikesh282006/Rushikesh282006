@@ -113,9 +113,10 @@
    "2026-12-20": 2,
    "2026-12-21": 4,
    "2026-12-22": 7,
-   "2026-12-29": 6
+   "2026-12-29": 6,
+   "2026-12-30": 6
   },
-  "synced": "2026-12-30 04:07 UTC"
+  "synced": "2026-12-30 13:23 UTC"
  },
  "leetcode": {
   "totals": {
@@ -125,13 +126,23 @@
    "Hard": 1006
   },
   "solved": {
-   "All": 196,
-   "Easy": 109,
+   "All": 197,
+   "Easy": 110,
    "Medium": 84,
    "Hard": 3
   },
-  "rank": 931560,
+  "rank": 921847,
   "recent": [
+   {
+    "title": "Valid Parentheses",
+    "slug": "valid-parentheses",
+    "ts": 1798635833
+   },
+   {
+    "title": "Kth Distinct String in an Array",
+    "slug": "kth-distinct-string-in-an-array",
+    "ts": 1798635230
+   },
    {
     "title": "Min Stack",
     "slug": "min-stack",
@@ -146,20 +157,10 @@
     "title": "Minimum Deletions for At Most K Distinct Characters",
     "slug": "minimum-deletions-for-at-most-k-distinct-characters",
     "ts": 1797944845
-   },
-   {
-    "title": "Permutation in String",
-    "slug": "permutation-in-string",
-    "ts": 1797859506
-   },
-   {
-    "title": "Two Sum II - Input Array Is Sorted",
-    "slug": "two-sum-ii-input-array-is-sorted",
-    "ts": 1797777779
    }
   ],
   "streak": 24,
-  "active_days": 128,
-  "synced": "2026-12-30 04:07 UTC"
+  "active_days": 129,
+  "synced": "2026-12-30 13:23 UTC"
  }
 }
