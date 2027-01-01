@@ -8,7 +8,7 @@
    [
     "Python",
     "#3572A5",
-    1094412
+    1098973
    ],
    [
     "Jupyter Notebook",
@@ -114,9 +114,10 @@
    "2026-12-21": 4,
    "2026-12-22": 7,
    "2026-12-29": 6,
-   "2026-12-30": 6
+   "2026-12-30": 6,
+   "2027-01-01": 2
   },
-  "synced": "2027-01-01 10:28 UTC"
+  "synced": "2027-01-01 19:14 UTC"
  },
  "leetcode": {
   "totals": {
@@ -126,13 +127,23 @@
    "Hard": 1006
   },
   "solved": {
-   "All": 200,
+   "All": 201,
    "Easy": 112,
-   "Medium": 85,
+   "Medium": 86,
    "Hard": 3
   },
   "rank": 902543,
   "recent": [
+   {
+    "title": "Majority Element II",
+    "slug": "majority-element-ii",
+    "ts": 1798825998
+   },
+   {
+    "title": "First Bad Version",
+    "slug": "first-bad-version",
+    "ts": 1798813166
+   },
    {
     "title": "Search a 2D Matrix",
     "slug": "search-a-2d-matrix",
@@ -147,20 +158,10 @@
     "title": "Find Center of Star Graph",
     "slug": "find-center-of-star-graph",
     "ts": 1798722128
-   },
-   {
-    "title": "Valid Parentheses",
-    "slug": "valid-parentheses",
-    "ts": 1798635833
-   },
-   {
-    "title": "Kth Distinct String in an Array",
-    "slug": "kth-distinct-string-in-an-array",
-    "ts": 1798635230
    }
   ],
   "streak": 24,
   "active_days": 130,
-  "synced": "2027-01-01 10:28 UTC"
+  "synced": "2027-01-01 19:14 UTC"
  }
 }
